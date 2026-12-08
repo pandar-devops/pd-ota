@@ -1,10 +1,10 @@
 {
   "ios": {
-    "version": 24,
+    "version": 25,
     "allowedAppVersions": [
       "2.0.3"
     ],
-    "url": "https://raw.githubusercontent.com/pandar-devops/pd-ota/main/ios/main-v24.jsbundle.zip"
+    "url": "https://raw.githubusercontent.com/pandar-devops/pd-ota/main/ios/main-v25.jsbundle.zip"
   },
   "android": {
     "version": 18,
