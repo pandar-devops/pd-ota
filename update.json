@@ -1,17 +1,17 @@
 {
   "ios": {
-    "version": 26,
+    "version": 27,
     "allowedAppVersions": [
       "2.0.3"
     ],
-    "url": "https://raw.githubusercontent.com/pandar-devops/pd-ota/main/ios/main-v26.jsbundle.zip"
+    "url": "https://raw.githubusercontent.com/pandar-devops/pd-ota/main/ios/main-v27.jsbundle.zip"
   },
   "android": {
-    "version": 19,
+    "version": 20,
     "allowedAppVersions": [
       "4.0.5",
       "4.0.6"
     ],
-    "url": "https://raw.githubusercontent.com/pandar-devops/pd-ota/main/android/index.android.bundle-v19.zip"
+    "url": "https://raw.githubusercontent.com/pandar-devops/pd-ota/main/android/index.android.bundle-v20.zip"
   }
 }
